@@ -29,5 +29,7 @@ Open `http://localhost:8000`.
 
 - Main content: `index.html`
 - Colors and layout: `styles.css`
-- Filtering and animations: `script.js`
+- Map hover, menu and scroll fills: `script.js`
+- Fonts (self-hosted, OFL): `assets/fonts/`
+- Link preview and icons: `assets/og-image.png`, `assets/favicon.svg`, `assets/apple-touch-icon.png`
 - Resume: `assets/Vishwas_Prabhakara_Resume.pdf`

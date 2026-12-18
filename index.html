@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vishwasprabhakara.github.io/">
   <meta property="og:title" content="Vishwas Prabhakara | ML Engineer">
-  <meta property="og:description" content="Forecasting, MLOps and LLM systems with measured results: DataLens 95.8%, PaperLens 82% Recall@5, Sutra 97.5% task success, AquaOps 11.84% sMAPE.">
+  <meta property="og:description" content="Forecasting, MLOps and LLM systems with measured results: SQLoRA 45% → 75% with QLoRA, DataLens 95.8%, PaperLens 82% Recall@5, Sutra 97.5% task success, AquaOps 11.84% sMAPE.">
   <meta property="og:image" content="https://vishwasprabhakara.github.io/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -115,13 +115,14 @@
 
     <section class="lines" id="lines" aria-labelledby="lines-title">
       <div class="wrap lines-head">
-        <div><h2 id="lines-title">Projects</h2><p class="lines-note">Each coloured line on the map is one project. Pick one.</p></div>
+        <div><h2 id="lines-title">Projects</h2><p class="lines-note">Each coloured line is one project. Pick one.</p></div>
         <div class="tabs" role="tablist" aria-label="Projects">
           <button class="tab" role="tab" type="button" id="tab-groundwater" aria-controls="groundwater" aria-selected="true" data-line="yellow"><span class="code" aria-hidden="true">Y</span><b>Groundwater</b></button>
           <button class="tab" role="tab" type="button" id="tab-aquaops" aria-controls="aquaops" aria-selected="false" data-line="blue"><span class="code" aria-hidden="true">B</span><b>AquaOps</b></button>
           <button class="tab" role="tab" type="button" id="tab-sutra" aria-controls="sutra" aria-selected="false" data-line="purple"><span class="code" aria-hidden="true">P</span><b>Sutra</b></button>
           <button class="tab" role="tab" type="button" id="tab-datalens" aria-controls="datalens" aria-selected="false" data-line="green"><span class="code" aria-hidden="true">G</span><b>DataLens</b></button>
           <button class="tab" role="tab" type="button" id="tab-paperlens" aria-controls="paperlens" aria-selected="false" data-line="pink"><span class="code" aria-hidden="true">K</span><b>PaperLens</b></button>
+          <button class="tab" role="tab" type="button" id="tab-sqlora" aria-controls="sqlora" aria-selected="false" data-line="orange"><span class="code" aria-hidden="true">O</span><b>SQLoRA</b></button>
         </div>
       </div>
       <!-- Yellow: Groundwater -->
@@ -334,6 +335,49 @@
           </figure>
         </div>
       </article>
+
+      <!-- Orange: SQLoRA -->
+      <article class="line panel" id="sqlora" data-line="orange" role="tabpanel" aria-labelledby="tab-sqlora">
+        <header class="line-sign">
+          <div class="wrap sign-row">
+            <span class="code" aria-hidden="true">O</span>
+            <div class="sign-name"><h2 id="sq-title">SQLoRA</h2>
+            <p class="sub">Orange line <span lang="kn">ಕಿತ್ತಳೆ ಮಾರ್ಗ</span> <span class="meta">• QLoRA fine-tuning • text-to-SQL</span></p></div>
+            <div class="links">
+              <a class="btn btn-on" href="https://github.com/VishwasPrabhakara/sqlora" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </header>
+        <div class="wrap route-wrap">
+          <ol class="route" aria-label="Pipeline">
+              <li><span>Spider, 7k pairs</span></li>
+              <li class="x"><span>4-bit QLoRA</span></li>
+              <li><span>Schema + FKs + rows</span></li>
+              <li><span>Self-consistency</span></li>
+              <li><span>Execution check</span></li>
+            </ol>
+        </div>
+        <div class="wrap line-body">
+          <div class="line-copy">
+            <p class="summary">Fine-tuned Qwen2.5-1.5B with 4-bit QLoRA on Spider and scored it by running the SQL on databases it never saw in training. Thirteen ablations on the same 200 questions, then the full 1,034-question dev set.</p>
+            <p class="lesson"><b>What I learned</b> Prompting barely moved the base model (+1 point) and schema retrieval hurt on small schemas (−3). Fine-tuning did the heavy lifting (+20), and voting over five candidates added 4.5 more.</p>
+          </div>
+          <figure class="evidence">
+            <div class="bars" role="img" aria-label="Execution accuracy on the full dev set: fine-tuned 74.6 percent versus base 45.2 percent; on 200 questions, fine-tuned plus self-consistency 74 percent, base with rich prompt 46.5 percent">
+              <div class="bar" style="--v:74.6"><span>Fine-tuned + voting, full dev</span><i></i><b>74.6%</b></div>
+              <div class="bar muted" style="--v:45.2"><span>Base model, full dev</span><i></i><b>45.2%</b></div>
+              <div class="bar" style="--v:65.5"><span>Fine-tuned only, 200 Qs</span><i></i><b>65.5%</b></div>
+              <div class="bar muted" style="--v:46.5"><span>Base + rich prompt, 200 Qs</span><i></i><b>46.5%</b></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Dev questions</dt><dd>1,034</dd></div>
+              <div><dt>McNemar p</dt><dd>&lt;10⁻⁶⁰</dd></div>
+              <div><dt>Ablations</dt><dd>13</dd></div>
+            </dl>
+            <figcaption>Execution accuracy on unseen Spider databases.</figcaption>
+          </figure>
+        </div>
+      </article>
     </section>
 
     <!-- Hackathons -->
@@ -394,7 +438,7 @@
           <li><time>2022</time><div><h3>ML Intern, Varcons Technologies</h3><p>TensorFlow training and inference tuning in a client pipeline.</p></div></li>
           <li><time>2024</time><div><h3>IISc Project Intern</h3><p>Reconciled three groundwater sources; computer vision for microplastics.</p></div></li>
           <li><time>2025</time><div><h3>IISc Project Assistant (AI &amp; ML)</h3><p>Sole owner of city-scale forecasting, delivered to BWSSB.</p></div></li>
-          <li class="now"><time>2026</time><div><h3>Evaluation and shipping</h3><p>AquaOps CI and quality gates, Sutra eval harness, DataLens and PaperLens benchmarks.</p></div></li>
+          <li class="now"><time>2026</time><div><h3>Evaluation and shipping</h3><p>AquaOps CI and quality gates, Sutra eval harness, DataLens and PaperLens benchmarks, QLoRA fine-tuning (SQLoRA).</p></div></li>
         </ol>
         <div class="stack">
           <div><h3>Modelling</h3><p><span>Python</span><span>PyTorch</span><span>scikit-learn</span><span>LightGBM</span><span>TensorFlow</span></p></div>

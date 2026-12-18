@@ -24,6 +24,7 @@
   --yellow: #f2b600;
   --pink: #c72d72;
   --blue: #1b63bf;
+  --orange: #b4500f;
   --sans: "Overpass", system-ui, sans-serif;
   --kn: "Noto Sans Kannada", sans-serif;
   --ease: cubic-bezier(.16, 1, .3, 1);
@@ -34,6 +35,7 @@
 [data-line="yellow"] { --line: var(--yellow); --on-line: var(--ink); }
 [data-line="pink"]   { --line: var(--pink);   --on-line: #fff; }
 [data-line="blue"]   { --line: var(--blue);   --on-line: #fff; }
+[data-line="orange"] { --line: var(--orange); --on-line: #fff; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }

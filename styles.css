@@ -102,7 +102,7 @@ p { margin: 0; }
 .key li { display: flex; align-items: center; gap: 10px; }
 .key i { display: inline-block; flex: none; }
 .k-trunk { width: 28px; height: 8px; border-radius: 8px; background: var(--ink); }
-.k-line { width: 28px; height: 8px; border-radius: 8px; background: linear-gradient(90deg, var(--pink) 0 20%, var(--yellow) 20% 40%, var(--purple) 40% 60%, var(--green) 60% 80%, var(--blue) 80%); }
+.k-line { width: 28px; height: 8px; border-radius: 8px; background: linear-gradient(90deg, var(--pink) 0 20%, var(--yellow) 20% 40%, var(--purple) 40% 60%, var(--green) 60% 75%, var(--blue) 75% 88%, var(--orange) 88%); }
 .k-sign { width: 22px; height: 16px; border-radius: 4px; border: 2px solid var(--ink); background: linear-gradient(90deg, var(--blue) 0 40%, #fff 40%); }
 .map-scroll { overflow-x: auto; }
 .network { display: block; width: 100%; min-width: 820px; height: auto; }

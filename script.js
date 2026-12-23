@@ -70,7 +70,7 @@ if (panels.some((p) => p.id === location.hash.slice(1))) addEventListener("load"
 addEventListener("hashchange", () => { if (show(location.hash.slice(1))) document.querySelector(".lines-head").scrollIntoView(); });
 
 // Clicking a line, stop or end circle on the map opens that project.
-const lineToPanel = { yellow: "groundwater", blue: "aquaops", purple: "sutra", green: "datalens", pink: "paperlens" };
+const lineToPanel = { yellow: "groundwater", blue: "aquaops", purple: "sutra", green: "datalens", pink: "paperlens", orange: "sqlora", aqua: "leaktrace" };
 document.querySelectorAll(".network [data-line]").forEach((el) => {
   el.addEventListener("click", () => {
     const id = lineToPanel[el.dataset.line];

@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vishwasprabhakara.github.io/">
   <meta property="og:title" content="Vishwas Prabhakara | ML Engineer">
-  <meta property="og:description" content="Forecasting, MLOps and LLM systems with measured results: SQLoRA 45% → 75% with QLoRA, DataLens 95.8%, PaperLens 82% Recall@5, Sutra 97.5% task success, AquaOps 11.84% sMAPE.">
+  <meta property="og:description" content="Forecasting, MLOps and LLM systems with measured results: SQLoRA 45% → 75% with QLoRA, DataLens 95.8%, PaperLens 82% Recall@5, Sutra 97.5% task success, AquaOps 7.06% sMAPE, LeakTrace on AWS.">
   <meta property="og:image" content="https://vishwasprabhakara.github.io/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -69,7 +69,7 @@
         <div class="map-scroll">
           <svg class="network" viewBox="0 12 1200 442" role="img" aria-labelledby="map-title map-desc">
             <title id="map-title">Career and project map, 2022 to today</title>
-            <desc id="map-desc">A black career line runs from a 2022 ML internship through an M.E. in AI and ML, an IISc internship and the IISc Project Assistant role to today. Six project lines branch off when each project started: PaperLens in July 2024, Groundwater Outlook in October 2024, Sutra in April 2026, DataLens and AquaOps in June 2026, and SQLoRA in December 2026. Each ends at a sign with its measured result.</desc>
+            <desc id="map-desc">A black career line runs from a 2022 ML internship through an M.E. in AI and ML, an IISc internship and the IISc Project Assistant role to today. Seven project lines branch off when each project started: PaperLens in July 2024, Groundwater Outlook in October 2024, Sutra in April 2026, DataLens and AquaOps in June 2026, and SQLoRA and LeakTrace in December 2026. Each ends at a sign with its measured result.</desc>
             <g class="years" aria-hidden="true">
               <line x1="80" y1="38" x2="80" y2="380"/><text x="86" y="30">2022</text>
               <line x1="190" y1="38" x2="190" y2="380"/><text x="196" y="30">2023</text>
@@ -80,20 +80,22 @@
             </g>
             <g class="lines">
               <path class="trunk" pathLength="1" d="M60 380 H940"/>
-              <path class="ln" data-line="pink" pathLength="1" d="M375 380 L685 70 H940"/>
-              <path class="ln" data-line="yellow" pathLength="1" d="M420 380 L680 120 H940"/>
-              <path class="ln" data-line="purple" pathLength="1" d="M703 380 L913 170 H940"/>
-              <path class="ln" data-line="green" pathLength="1" d="M755 380 L915 220 H940"/>
-              <path class="ln" data-line="orange" pathLength="1" d="M880 380 L940 320"/>
-              <path class="ln" data-line="blue" pathLength="1" d="M795 380 L905 270 H940"/>
+              <path class="ln" data-line="pink" pathLength="1" d="M375 380 L699 56 H940"/>
+              <path class="ln" data-line="yellow" pathLength="1" d="M420 380 L698 102 H940"/>
+              <path class="ln" data-line="purple" pathLength="1" d="M703 380 L935 148 H940"/>
+              <path class="ln" data-line="green" pathLength="1" d="M752 380 L938 194 H940"/>
+              <path class="ln" data-line="orange" pathLength="1" d="M880 380 L940 286"/>
+              <path class="ln" data-line="blue" pathLength="1" d="M795 380 L935 240 H940"/>
+              <path class="ln" data-line="aqua" pathLength="1" d="M905 380 L940 332"/>
             </g>
             <g class="termini" aria-hidden="true">
-              <circle data-line="pink" cx="940" cy="70" r="10"/>
-              <circle data-line="yellow" cx="940" cy="120" r="10"/>
-              <circle data-line="purple" cx="940" cy="170" r="10"/>
-              <circle data-line="green" cx="940" cy="220" r="10"/>
-              <circle data-line="blue" cx="940" cy="270" r="10"/>
-              <circle data-line="orange" cx="940" cy="320" r="10"/>
+              <circle data-line="pink" cx="940" cy="56" r="10"/>
+              <circle data-line="yellow" cx="940" cy="102" r="10"/>
+              <circle data-line="purple" cx="940" cy="148" r="10"/>
+              <circle data-line="green" cx="940" cy="194" r="10"/>
+              <circle data-line="blue" cx="940" cy="240" r="10"/>
+              <circle data-line="orange" cx="940" cy="286" r="10"/>
+              <circle data-line="aqua" cx="940" cy="332" r="10"/>
             </g>
             <g class="career">
               <circle cx="102" cy="380" r="10"/><text x="102" y="416">ML Intern</text><text class="sub2" x="102" y="435">Varcons • 2022</text>
@@ -103,12 +105,13 @@
               <rect class="now" x="923" y="363" width="34" height="34" rx="17"/><circle class="now-in" cx="940" cy="380" r="8"/><text x="940" y="416">Today</text><text class="sub2" x="940" y="435">Open to ML roles</text>
             </g>
             <g class="sgns">
-              <a href="#paperlens" data-line="pink" aria-label="PaperLens: 82% Recall@5 • since Jul 2024"><rect class="sg" x="955" y="49" width="240" height="42" rx="8"/><rect class="sg-c" x="955" y="49" width="40" height="42" rx="8"/><text class="sg-k" x="975" y="76">K</text><text class="sg-n" x="1005" y="67">PaperLens</text><text class="sg-cap" x="1005" y="84">Recall@5 • since Jul 2024</text><text class="sg-m" x="1185" y="69">82%</text></a>
-              <a href="#groundwater" data-line="yellow" aria-label="Groundwater: 0.907 R² • since Oct 2024"><rect class="sg" x="955" y="99" width="240" height="42" rx="8"/><rect class="sg-c" x="955" y="99" width="40" height="42" rx="8"/><text class="sg-k" x="975" y="126">Y</text><text class="sg-n" x="1005" y="117">Groundwater</text><text class="sg-cap" x="1005" y="134">R² • since Oct 2024</text><text class="sg-m" x="1185" y="119">0.907</text></a>
-              <a href="#sutra" data-line="purple" aria-label="Sutra: 97.5% task success • since Apr 2026"><rect class="sg" x="955" y="149" width="240" height="42" rx="8"/><rect class="sg-c" x="955" y="149" width="40" height="42" rx="8"/><text class="sg-k" x="975" y="176">P</text><text class="sg-n" x="1005" y="167">Sutra</text><text class="sg-cap" x="1005" y="184">task success • since Apr 2026</text><text class="sg-m" x="1185" y="169">97.5%</text></a>
-              <a href="#datalens" data-line="green" aria-label="DataLens: 95.8% accuracy • since Jun 2026"><rect class="sg" x="955" y="199" width="240" height="42" rx="8"/><rect class="sg-c" x="955" y="199" width="40" height="42" rx="8"/><text class="sg-k" x="975" y="226">G</text><text class="sg-n" x="1005" y="217">DataLens</text><text class="sg-cap" x="1005" y="234">accuracy • since Jun 2026</text><text class="sg-m" x="1185" y="219">95.8%</text></a>
-              <a href="#aquaops" data-line="blue" aria-label="AquaOps: 11.84% sMAPE • since Jun 2026"><rect class="sg" x="955" y="249" width="240" height="42" rx="8"/><rect class="sg-c" x="955" y="249" width="40" height="42" rx="8"/><text class="sg-k" x="975" y="276">B</text><text class="sg-n" x="1005" y="267">AquaOps</text><text class="sg-cap" x="1005" y="284">sMAPE • since Jun 2026</text><text class="sg-m" x="1185" y="269">11.84%</text></a>
-              <a href="#sqlora" data-line="orange" aria-label="SQLoRA: 74.6% exec accuracy • since Dec 2026"><rect class="sg" x="955" y="299" width="240" height="42" rx="8"/><rect class="sg-c" x="955" y="299" width="40" height="42" rx="8"/><text class="sg-k" x="975" y="326">O</text><text class="sg-n" x="1005" y="317">SQLoRA</text><text class="sg-cap" x="1005" y="334">exec accuracy • since Dec 2026</text><text class="sg-m" x="1185" y="319">74.6%</text></a>
+              <a href="#paperlens" data-line="pink" aria-label="PaperLens: 82% Recall@5 • since Jul 2024"><rect class="sg" x="955" y="36" width="240" height="40" rx="8"/><rect class="sg-c" x="955" y="36" width="40" height="40" rx="8"/><text class="sg-k" x="975" y="62">K</text><text class="sg-n" x="1005" y="53">PaperLens</text><text class="sg-cap" x="1005" y="70">Recall@5 • since Jul 2024</text><text class="sg-m" x="1185" y="55">82%</text></a>
+              <a href="#groundwater" data-line="yellow" aria-label="Groundwater: 0.907 R² • since Oct 2024"><rect class="sg" x="955" y="82" width="240" height="40" rx="8"/><rect class="sg-c" x="955" y="82" width="40" height="40" rx="8"/><text class="sg-k" x="975" y="108">Y</text><text class="sg-n" x="1005" y="99">Groundwater</text><text class="sg-cap" x="1005" y="116">R² • since Oct 2024</text><text class="sg-m" x="1185" y="101">0.907</text></a>
+              <a href="#sutra" data-line="purple" aria-label="Sutra: 97.5% task success • since Apr 2026"><rect class="sg" x="955" y="128" width="240" height="40" rx="8"/><rect class="sg-c" x="955" y="128" width="40" height="40" rx="8"/><text class="sg-k" x="975" y="154">P</text><text class="sg-n" x="1005" y="145">Sutra</text><text class="sg-cap" x="1005" y="162">task success • since Apr 2026</text><text class="sg-m" x="1185" y="147">97.5%</text></a>
+              <a href="#datalens" data-line="green" aria-label="DataLens: 95.8% accuracy • since Jun 2026"><rect class="sg" x="955" y="174" width="240" height="40" rx="8"/><rect class="sg-c" x="955" y="174" width="40" height="40" rx="8"/><text class="sg-k" x="975" y="200">G</text><text class="sg-n" x="1005" y="191">DataLens</text><text class="sg-cap" x="1005" y="208">accuracy • since Jun 2026</text><text class="sg-m" x="1185" y="193">95.8%</text></a>
+              <a href="#aquaops" data-line="blue" aria-label="AquaOps: 7.06% sMAPE • since Jun 2026"><rect class="sg" x="955" y="220" width="240" height="40" rx="8"/><rect class="sg-c" x="955" y="220" width="40" height="40" rx="8"/><text class="sg-k" x="975" y="246">B</text><text class="sg-n" x="1005" y="237">AquaOps</text><text class="sg-cap" x="1005" y="254">sMAPE • since Jun 2026</text><text class="sg-m" x="1185" y="239">7.06%</text></a>
+              <a href="#sqlora" data-line="orange" aria-label="SQLoRA: 74.6% exec accuracy • since Dec 2026"><rect class="sg" x="955" y="266" width="240" height="40" rx="8"/><rect class="sg-c" x="955" y="266" width="40" height="40" rx="8"/><text class="sg-k" x="975" y="292">O</text><text class="sg-n" x="1005" y="283">SQLoRA</text><text class="sg-cap" x="1005" y="300">exec accuracy • since Dec 2026</text><text class="sg-m" x="1185" y="285">74.6%</text></a>
+              <a href="#leaktrace" data-line="aqua" aria-label="LeakTrace: 107/120 poor photos traced • Dec 2026"><rect class="sg" x="955" y="312" width="240" height="40" rx="8"/><rect class="sg-c" x="955" y="312" width="40" height="40" rx="8"/><text class="sg-k" x="975" y="338">A</text><text class="sg-n" x="1005" y="329">LeakTrace</text><text class="sg-cap" x="1005" y="346">poor photos traced • Dec 2026</text><text class="sg-m" x="1185" y="331">107/120</text></a>
             </g>
           </svg>
         </div>
@@ -122,6 +125,7 @@
         <div class="tabs" role="tablist" aria-label="Projects">
           <button class="tab" role="tab" type="button" id="tab-groundwater" aria-controls="groundwater" aria-selected="true" data-line="yellow"><span class="code" aria-hidden="true">Y</span><b>Groundwater</b></button>
           <button class="tab" role="tab" type="button" id="tab-aquaops" aria-controls="aquaops" aria-selected="false" data-line="blue"><span class="code" aria-hidden="true">B</span><b>AquaOps</b></button>
+          <button class="tab" role="tab" type="button" id="tab-leaktrace" aria-controls="leaktrace" aria-selected="false" data-line="aqua"><span class="code" aria-hidden="true">A</span><b>LeakTrace</b></button>
           <button class="tab" role="tab" type="button" id="tab-sutra" aria-controls="sutra" aria-selected="false" data-line="purple"><span class="code" aria-hidden="true">P</span><b>Sutra</b></button>
           <button class="tab" role="tab" type="button" id="tab-datalens" aria-controls="datalens" aria-selected="false" data-line="green"><span class="code" aria-hidden="true">G</span><b>DataLens</b></button>
           <button class="tab" role="tab" type="button" id="tab-paperlens" aria-controls="paperlens" aria-selected="false" data-line="pink"><span class="code" aria-hidden="true">K</span><b>PaperLens</b></button>
@@ -175,35 +179,81 @@
             <span class="code" aria-hidden="true">B</span>
             <div class="sign-name"><h2 id="aq-title">AquaOps</h2>
             <p class="sub">Blue line <span lang="kn">ನೀಲಿ ಮಾರ್ಗ</span> <span class="meta">• MLOps • water-demand forecasting</span></p></div>
-            <div class="links"><a class="btn btn-on" href="https://github.com/VishwasPrabhakara/aquaops" target="_blank" rel="noopener">GitHub</a></div>
+            <div class="links">
+              <a class="btn btn-on" href="https://aquaops-dashboard.wittyfield-8b01272e.centralindia.azurecontainerapps.io" target="_blank" rel="noopener">Live demo</a>
+              <a class="btn btn-on-line" href="https://github.com/VishwasPrabhakara/aquaops" target="_blank" rel="noopener">GitHub</a>
+            </div>
           </div>
         </header>
         <div class="wrap route-wrap">
           <ol class="route" aria-label="Pipeline">
-              <li><span>44 zones</span></li>
+              <li><span>45 zones</span></li>
               <li class="x"><span>MLflow + DVC</span></li>
               <li><span>Quality gate</span></li>
               <li><span>PSI drift checks</span></li>
-              <li><span>FastAPI + Docker</span></li>
+              <li><span>API on Azure</span></li>
             </ol>
         </div>
         <div class="wrap line-body">
           <div class="line-copy">
-            <p class="summary">Production-style urban water-demand forecasting with controlled model promotion, drift monitoring and conditional retraining, across 7,271 monthly records in 44 zones. Beat the best baseline in 3 of 4 backtest windows.</p>
-            <p class="lesson"><b>What I learned</b> A PyTorch MLP lost to Extra Trees (14.4% vs 11.84% sMAPE). The quality gate kept the simpler model, which is the point of having one.</p>
+            <p class="summary">Production-style urban water-demand forecasting with controlled model promotion, drift monitoring and conditional retraining, across 7,392 monthly records in 45 zones. Beat the best baseline in all 4 backtest windows. The API and dashboard run on Azure Container Apps, built with Terraform.</p>
+            <p class="lesson"><b>What failed, honestly</b> I first published 11.84%. A 77% drop on the dashboard showed the last month was only partly published, so I fixed the data and reran everything. A PyTorch MLP still lost to Extra Trees.</p>
           </div>
           <figure class="evidence">
-            <div class="bars" role="img" aria-label="sMAPE, lower is better: Extra Trees 11.84 percent, PyTorch MLP 14.4 percent">
-              <div class="bar" style="--v:59.2"><span>Extra Trees (champion)</span><i></i><b>11.84%</b></div>
-              <div class="bar muted" style="--v:72"><span>PyTorch MLP</span><i></i><b>14.4%</b></div>
+            <div class="bars" role="img" aria-label="sMAPE, lower is better: Extra Trees 7.06 percent, last-month baseline 9.03 percent, PyTorch MLP 10.12 percent">
+              <div class="bar" style="--v:58.8"><span>Extra Trees (champion)</span><i></i><b>7.06%</b></div>
+              <div class="bar muted" style="--v:75.3"><span>Same as last month</span><i></i><b>9.03%</b></div>
+              <div class="bar muted" style="--v:84.3"><span>PyTorch MLP</span><i></i><b>10.12%</b></div>
             </div>
             <dl class="facts">
-              <div><dt>Windows won</dt><dd>3 / 4</dd></div>
+              <div><dt>Windows won</dt><dd>4 / 4</dd></div>
               <div><dt>Tests in CI</dt><dd>80+</dd></div>
               <div><dt>Test modules</dt><dd>12</dd></div>
-              <div><dt>Zones</dt><dd>44</dd></div>
+              <div><dt>Zones</dt><dd>45</dd></div>
             </dl>
             <figcaption>sMAPE on rolling backtests, lower is better.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Aqua: LeakTrace -->
+      <article class="line panel" id="leaktrace" data-line="aqua" role="tabpanel" aria-labelledby="tab-leaktrace">
+        <header class="line-sign">
+          <div class="wrap sign-row">
+            <span class="code" aria-hidden="true">A</span>
+            <div class="sign-name"><h2 id="lt-title">LeakTrace</h2>
+            <p class="sub">Aqua line <span lang="kn">ಆಕ್ವಾ ಮಾರ್ಗ</span> <span class="meta">• Exam paper security • computer vision on AWS</span></p></div>
+            <div class="links">
+              <a class="btn btn-on" href="https://hw5blhnn05.execute-api.ap-south-1.amazonaws.com/" target="_blank" rel="noopener">Live demo</a>
+              <a class="btn btn-on-line" href="https://github.com/VishwasPrabhakara/LeakTrace" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </header>
+        <div class="wrap route-wrap">
+          <ol class="route" aria-label="Pipeline">
+              <li><span>Mark each copy</span></li>
+              <li class="x"><span>Time lock</span></li>
+              <li><span>Open in the hall</span></li>
+              <li><span>Tamper-evident log</span></li>
+              <li><span>Trace the leak</span></li>
+            </ol>
+        </div>
+        <div class="wrap line-body">
+          <div class="line-copy">
+            <p class="summary">Inspired by the NEET and Karnataka paper leaks. An exam paper stays locked until exam time, opens only on the hall's own device, and carries a hidden mark. If a photo leaks, a PyTorch model and a statistical matcher work out which of 4,750 centres it came from, or say "not sure". Serverless on AWS, built with Terraform.</p>
+            <p class="lesson"><b>What I learned</b> I expected blur to be the problem. Tests showed the marks were readable, but small pieces couldn't be placed on the page, so I trained the model for that instead. It can't stop someone who leaks questions before the paper is locked.</p>
+          </div>
+          <figure class="evidence">
+            <div class="bars" role="img" aria-label="Correct traces out of 120 very poor simulated photos: 107 with the model, 46 without it">
+              <div class="bar" style="--v:89.2"><span>With the model</span><i></i><b>107</b></div>
+              <div class="bar muted" style="--v:38.3"><span>Without it</span><i></i><b>46</b></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Wrong centre named</dt><dd>0</dd></div>
+              <div><dt>Possible centres</dt><dd>4,750</dd></div>
+              <div><dt>Real photos traced</dt><dd>4 / 4</dd></div>
+            </dl>
+            <figcaption>Correct traces from 120 simulated, very poor photos.</figcaption>
           </figure>
         </div>
       </article>

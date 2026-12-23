@@ -152,6 +152,7 @@
             </ol>
         </div>
         <div class="wrap line-body">
+          <video class="film" src="assets/films/groundwater.mp4" poster="assets/films/groundwater.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Short silent animation. Depth to water in a borewell is measured in 37 wards, 3,552 ward-months of records go into a model, and it forecasts six months ahead. R squared is 0.907 at shorter horizons and 0.606 across the final test."></video>
           <div class="line-copy">
             <p class="summary">Six-month groundwater forecasts for 37 Bengaluru wards (scaling to 100+), built with BWSSB. I own the ML workflow end to end, and built anomaly checks for 800+ borewell sensors that found issues in 92 of 100 devices for one vendor. I also built and deployed the <a href="https://vishwasprabhakara.github.io/bwssb-borewell-dashboard-iisc/">BWSSB borewell dashboard</a> (198 wards) and the lab's <a href="https://vishwasprabhakara.github.io/plasma_lab_lims/">sample-tracking LIMS</a> with an append-only audit log.</p>
             <p class="lesson"><b>What failed, honestly</b> Accuracy drops with horizon: R² 0.907 at shorter horizons, 0.606 across the final test. I report both instead of the flattering one.</p>
@@ -195,6 +196,7 @@
             </ol>
         </div>
         <div class="wrap line-body">
+          <video class="film" src="assets/films/aquaops.mp4" poster="assets/films/aquaops.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Short silent animation. Water demand for 45 Austin zones is forecast. Extra Trees passes the quality gate and a PyTorch network does not. The system runs on Azure and flags drift. Error is 7.06 percent, against 9.03 for last month's value and 10.12 for PyTorch."></video>
           <div class="line-copy">
             <p class="summary">Production-style urban water-demand forecasting with controlled model promotion, drift monitoring and conditional retraining, across 7,392 monthly records in 45 zones. Beat the best baseline in all 4 backtest windows. The API and dashboard run on Azure Container Apps, built with Terraform.</p>
             <p class="lesson"><b>What failed, honestly</b> I first published 11.84%. A 77% drop on the dashboard showed the last month was only partly published, so I fixed the data and reran everything. A PyTorch MLP still lost to Extra Trees.</p>
@@ -239,6 +241,7 @@
             </ol>
         </div>
         <div class="wrap line-body">
+          <video class="film" src="assets/films/leaktrace.mp4" poster="assets/films/leaktrace.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Short silent animation. Each exam centre's paper has words shifted in its own pattern. The paper unlocks only at exam time. A leaked photo is compared with 4,750 patterns and matched to centre 1183. The trained model traces 107 of 120 poor photos, against 46 without it."></video>
           <div class="line-copy">
             <p class="summary">Inspired by the NEET and Karnataka paper leaks. An exam paper stays locked until exam time, opens only on the hall's own device, and carries a hidden mark. If a photo leaks, a PyTorch model and a statistical matcher work out which of 4,750 centres it came from, or say "not sure". Serverless on AWS, built with Terraform.</p>
             <p class="lesson"><b>What I learned</b> I expected blur to be the problem. Tests showed the marks were readable, but small pieces couldn't be placed on the page, so I trained the model for that instead. It can't stop someone who leaks questions before the paper is locked.</p>
@@ -281,6 +284,7 @@
             </ol>
         </div>
         <div class="wrap line-body">
+          <video class="film" src="assets/films/sutra.mp4" poster="assets/films/sutra.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Short silent animation. A person asks to move a meeting and tell the team. An orchestrator picks the calendar and email agents out of six. The email is sent only after the person approves it. Task success rose from 92.5 to 97.5 percent."></video>
           <div class="line-copy">
             <p class="summary">A multi-agent chief of staff: an orchestrator and 6 agents with real Calendar and Gmail tools, streaming traces, memory, and human confirmation before anything goes out. FastAPI, React and TypeScript on Google Cloud Run.</p>
             <p class="lesson"><b>What failed, honestly</b> The first agent loop failed 3 of 40 eval tasks. Fixing it took task success from 92.5% to 97.5%, with 0 unintended actions.</p>
@@ -325,6 +329,7 @@
             </ol>
         </div>
         <div class="wrap line-body">
+          <video class="film" src="assets/films/datalens.mp4" poster="assets/films/datalens.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Short silent animation. A question in plain English is typed. DataLens picks three tables, writes read-only SQL, checks it and draws a chart. Accuracy rose from 90.6 to 95.8 percent."></video>
           <div class="line-copy">
             <p class="summary">Ask a database a question in plain English and get validated SQL and a chart. Hybrid schema retrieval, constrained generation, a read-only policy and correction retries, stress-tested on a 208-table schema.</p>
             <p class="lesson"><b>What failed, honestly</b> Top-k schema retrieval kept dropping join tables. Adaptive table selection fixed it: 90.6% to 95.8% overall, hard queries 73% to 91%.</p>
@@ -369,6 +374,7 @@
             </ol>
         </div>
         <div class="wrap line-body">
+          <video class="film" src="assets/films/paperlens.mp4" poster="assets/films/paperlens.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Short silent animation. Up to 200 PDF pages and one question. Searches by words and by meaning find passages, a reranker sorts them, and the answer links to its page. The right passage is in the top five 82 percent of the time, against 68."></video>
           <div class="line-copy">
             <p class="summary">Citation-aware question answering over up to 5 PDFs and 200 pages: dense and sparse retrieval, rank fusion, local cross-encoder reranking, and page-level citations filtered to the answer.</p>
             <p class="lesson"><b>What I learned</b> My LLM-as-judge agreed with human labels only 73% of the time, so I treat it as a signal and score retrieval on 60 labelled questions.</p>
@@ -411,6 +417,7 @@
             </ol>
         </div>
         <div class="wrap line-body">
+          <video class="film" src="assets/films/sqlora.mp4" poster="assets/films/sqlora.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Short silent animation. A small model writes wrong SQL. QLoRA trains a thin adapter while the model stays frozen. It then writes five answers and the majority wins. Accuracy rose from 45.2 to 74.6 percent."></video>
           <div class="line-copy">
             <p class="summary">Fine-tuned Qwen2.5-1.5B with 4-bit QLoRA on Spider and scored it by running the SQL on databases it never saw in training. Thirteen ablations on the same 200 questions, then the full 1,034-question dev set.</p>
             <p class="lesson"><b>What I learned</b> Prompting barely moved the base model (+1 point) and schema retrieval hurt on small schemas (−3). Fine-tuning did the heavy lifting (+20), and voting over five candidates added 4.5 more.</p>

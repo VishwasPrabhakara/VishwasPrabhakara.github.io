@@ -129,6 +129,7 @@ p { margin: 0; }
 .sgns a:hover .sg, .sgns a:focus-visible .sg { stroke-width: 3; }
 .network [data-line] { cursor: pointer; transition: opacity .35s var(--ease); }
 .map.focusing [data-line]:not(.on) { opacity: .15; }
+.train { fill: var(--ink); stroke: #fff; stroke-width: 2.5; opacity: 0; pointer-events: none; }
 .swipe { display: none; font-size: .875rem; color: var(--muted); margin-top: 6px; }
 
 /* Draw-in: career first, then each project as it branches */
@@ -159,7 +160,15 @@ p { margin: 0; }
 .tab[aria-selected="true"] .tm { color: inherit; opacity: .85; }
 .tab[aria-selected="true"] .code { border-color: var(--ink); }
 .panel[hidden] { display: none; }
-.anim .panel:not([hidden]) .line-body { animation: fade .5s var(--ease); }
+@supports not (view-transition-name: none) { .anim .panel:not([hidden]) .line-body { animation: fade .5s var(--ease); } }
+/* Changing project: the old panel leaves one way while the new one arrives from the other */
+.panel:not([hidden]) { view-transition-name: panel; }
+::view-transition-group(panel) { animation-duration: .45s; animation-timing-function: var(--ease); }
+::view-transition-old(panel), ::view-transition-new(panel) { height: 100%; object-fit: none; object-position: top; overflow: clip; }
+::view-transition-old(panel) { animation: leave .13s ease-in both; }
+::view-transition-new(panel) { animation: arrive .45s var(--ease) .11s both; }
+@keyframes leave { to { opacity: 0; transform: translateX(calc(var(--dir, 1) * -48px)); } }
+@keyframes arrive { from { opacity: 0; transform: translateX(calc(var(--dir, 1) * 64px)); } }
 .line { padding-bottom: 0; }
 .line-sign { background: var(--line); color: var(--on-line); }
 .sign-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px 20px; padding: 10px 0 8px; }
@@ -177,6 +186,7 @@ p { margin: 0; }
 .line-sign h2 { font-size: clamp(1.5rem, 2.6vw, 2.125rem); font-weight: 850; letter-spacing: -.03em; }
 
 .line-body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; padding-top: 16px; align-items: start; }
+.film { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 2px solid var(--ink); border-radius: 16px; background: var(--ground); }
 .summary { font-size: 1rem; line-height: 1.55; max-width: 62ch; }
 .route-wrap { padding-top: 16px; }
 .route { list-style: none; margin: 0; max-width: 820px; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); position: relative; }
@@ -206,6 +216,15 @@ p { margin: 0; }
 .evidence figcaption { margin-top: 6px; font-size: .8125rem; color: var(--muted); }
 .anim .lines .bar i::after { transform: scaleX(0); transition: transform 1s var(--ease); }
 .anim .lines.seen .bar i::after { transform: scaleX(1); }
+
+@media (min-width: 961px) {
+  .line-body { row-gap: 20px; }
+  .line-copy { display: contents; }
+  .film { grid-area: 1 / 1 / span 2; }
+  .evidence { grid-area: 1 / 2; }
+  .summary { grid-area: 3 / 1; }
+  .lesson { grid-area: 2 / 2 / span 2; align-self: start; margin-top: 0; }
+}
 
 /* Shared sections */
 .section { padding: 80px 0; }
@@ -269,6 +288,14 @@ p { margin: 0; }
 .mail:hover { color: var(--yellow); }
 .site-footer { background: var(--ink); color: #9aa1a9; border-top: 1px solid #2c3037; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 22px 0; font-size: .875rem; }
+
+/* Rows rise into place as they scroll in; browsers without scroll timelines just show them */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .sec-head, .board li, .more li, .about > div:first-child, .journey li, .stack > *, .end-grid > * { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+  }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(36px); } }
 
 /* Tablet and phone */
 @media (max-width: 960px) {
